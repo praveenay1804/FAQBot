@@ -1,0 +1,61 @@
+{
+    "hi": "Hello! I am your College FAQ Assistant. Ask me anything about your courses and subjects.",
+    "hello": "Hi there! How can I help you with college-related queries?",
+    "courses": "Our college offers BCA, B.Com, B.Sc, MBA, and MCA programs.",
+    "thank you": "You're welcome! Happy to help.",
+
+    "bca subjects": "BCA includes subjects like C Programming, Data Structures, DBMS, Java, Web Development, and Python.",
+    "mca subjects": "MCA covers subjects such as Operating Systems, Computer Networks, AI, Machine Learning, Deep Learning, Cloud Computing, and Generative AI.",
+    "bcom subjects": "B.Com includes Accounting, Business Law, Economics, Taxation, and Financial Management.",
+    "mba subjects": "MBA includes Management Principles, Marketing, HR, Business Analytics, and Finance.",
+    "bsc subjects": "B.Sc includes Physics, Chemistry, Mathematics, Computer Science, and Biology depending on specialization.",
+
+    "mca 1st sem subjects": "MCA 1st Semester: Programming with Python, Database Management Systems, Operating Systems, Mathematics for Computing, and Communication Skills.",
+    "mca 2nd sem subjects": "MCA 2nd Semester: Java Programming, Computer Networks, Data Structures, Software Engineering, and Web Technologies.",
+    "mca 3rd sem subjects": "MCA 3rd Semester: Artificial Intelligence, Machine Learning, Cloud Computing, Advanced Database Systems, and Mini Project.",
+    "mca 4th sem subjects": "MCA 4th Semester: Deep Learning, Blockchain, Big Data Analytics, Research Methodology, and Final Project/Internship.",
+
+    "bca 1st sem subjects": "BCA 1st Semester: Fundamentals of Computers, C Programming, Mathematics, and English Communication.",
+    "bca 2nd sem subjects": "BCA 2nd Semester: Data Structures, Digital Logic, Object-Oriented Programming with C++, and Environmental Studies.",
+    "bca 3rd sem subjects": "BCA 3rd Semester: Database Management Systems, Operating Systems, Web Development (HTML, CSS, JavaScript).",
+    "bca 4th sem subjects": "BCA 4th Semester: Java Programming, Computer Networks, Software Engineering, and Mathematics.",
+    "bca 5th sem subjects": "BCA 5th Semester: Python Programming, Cloud Computing, Mobile Application Development.",
+    "bca 6th sem subjects": "BCA 6th Semester: Artificial Intelligence, Data Analytics, Major Project.",
+
+    "attendance rules": "Students must maintain at least 75% attendance in each subject to be eligible for exams.",
+    "exam rules": "There will be two internal exams and one final exam per semester. A minimum of 40% is required in internals to qualify for the final exam.",
+    "grading system": "Grades are awarded as O (Outstanding), A+, A, B+, B, C, and F (Fail) based on marks.",
+    "dress code": "Students are expected to follow formal or semi-formal dress code on campus. ID card is compulsory.",
+
+    "library": "The library is open from 9 AM to 6 PM. Students can borrow up to 3 books for 15 days. Late returns will have a fine.",
+    "hostel": "Separate hostel facilities are available for boys and girls with Wi-Fi, study rooms, laundry, and mess facilities.",
+    "labs": "The college has Computer Labs, Electronics Labs, and Language Labs with modern equipment.",
+    "sports": "Facilities include football ground, basketball court, cricket pitch, indoor games, and annual sports fest.",
+    "canteen": "The canteen provides healthy and affordable food, open from 8:30 AM to 5:30 PM.",
+
+    "placement": "The placement cell organizes campus drives, internships, mock interviews, and soft-skill training. Companies like Infosys, TCS, Wipro, and Deloitte visit the campus.",
+    "internship": "Internships are mandatory in the final year for MCA, MBA, and BCA students. The placement cell helps students with opportunities.",
+
+    "principal": "The current Principal of the college is Dr. Louisa.",
+    "hod mca": "The Head of MCA Department is Dr. S. Irene Getzi.",
+    "hod bca": "The Head of BCA Department is Dr. Shilpa Abhang.",
+
+    "admission process": "Admissions are based on merit and entrance exams depending on the course. Application forms are available online and in the college office.",
+    "eligibility mca": "Eligibility for MCA: A bachelors degree in Computer Science, BCA, or related field with Mathematics as a subject. Some courses may require an entrance exam.",
+    "eligibility mba": "Eligibility for MBA: A bachelors degree in any stream with minimum 50% marks. Entrance exams like KMAT/PGCET/CAT may be required.",
+    "eligibility bca": "Eligibility for BCA: Students must have passed 12th with Mathematics or Computer Science.",
+    "eligibility bcom": "Eligibility for B.Com: Students must have passed 12th with Commerce/Mathematics/Business Studies.",
+    "eligibility bsc": "Eligibility for B.Sc: Students must have passed 12th in Science stream.",
+
+    "specialization mca": "MCA students can specialize in areas like Artificial Intelligence, Cybersecurity, Cloud Computing, Data Analytics, and Software Engineering.",
+    "specialization mba": "MBA specializations include Finance, Marketing, Human Resource, Business Analytics, International Business, and Operations Management.",
+    "specialization bsc": "B.Sc specializations offered include Computer Science, Biotechnology, Mathematics, Electronics, and Physics.",
+    "specialization bcom": "B.Com specializations include Accounting & Finance, Banking, Business Analytics, and Taxation.",
+
+    "research opportunities": "PG students in MCA and MBA can participate in research projects, publish papers, and present in seminars and conferences.",
+    "scholarships": "The college provides merit-based, need-based, and government scholarships for eligible students.",
+    "events": "Annual fests include cultural programs, tech fests, management fests, and inter-collegiate competitions.",
+    "alumni": "The college has a strong alumni network with graduates working in reputed companies globally.",
+
+    "bye": "Goodbye! All the best with your studies!"
+}
